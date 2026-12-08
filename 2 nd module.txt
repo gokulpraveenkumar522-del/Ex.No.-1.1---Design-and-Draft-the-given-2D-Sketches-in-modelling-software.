@@ -1,0 +1,17 @@
+for loop*
+while loop*
+break
+continue
+pass
+what is function:
+       lambda function
+       built in function
+       user defined function
+       
+datatypes:
+list 
+tuple
+string
+integer
+float
+
